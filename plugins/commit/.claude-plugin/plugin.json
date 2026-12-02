@@ -1,0 +1,8 @@
+{
+  "name": "commit",
+  "description": "Gitの変更を複数のworkerでレビューし、commitの可否、分割、メッセージを評価してからローカルcommitを実行する",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kawa0x5F"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "kawa-skills",
+  "description": "Kawa0x5F の Claude Code プラグイン",
+  "owner": {
+    "name": "Kawa0x5F"
+  },
+  "plugins": [
+    {
+      "name": "commit",
+      "description": "Gitの変更を複数のworkerでレビューし、commitの可否、分割、メッセージを評価してからローカルcommitを実行する",
+      "version": "0.1.0",
+      "source": "./plugins/commit"
+    }
+  ]
+}
