@@ -1,0 +1,17 @@
+{
+  "description": "git commit を commit スキル経由に限定するハーネス",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/require-commit-skill.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
